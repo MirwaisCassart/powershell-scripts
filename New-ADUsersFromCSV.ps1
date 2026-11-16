@@ -7,7 +7,7 @@
     et les crée (ou met à jour) dans Active Directory. Il gère également l'ajout
     automatique aux groupes de sécurité selon le service et les responsabilités.
 
-    Réalisé dans le cadre du BTS SIO option SISR — Stage APEI Les Papillons Blancs, Maubeuge.
+    Issu du projet d'équipe d'AP du BTS SIO option SISR (cas d'étude GSB, hors stage).
 
 .PARAMETER cheminCSV
     Chemin vers le fichier CSV contenant les utilisateurs.

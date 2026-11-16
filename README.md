@@ -1,6 +1,6 @@
 # PowerShell Scripts — Administration Active Directory
 
-Scripts PowerShell développés dans le cadre de stages en administration systèmes et réseaux (BTS SIO SISR).
+Script PowerShell issu d'un projet d'équipe du BTS SIO option SISR (cas d'étude GSB).
 
 ---
 
@@ -51,12 +51,10 @@ Paul;Bernard;logistique;;X
 
 ## Contexte
 
-Scripts réalisés lors de stages chez **APEI – Les Papillons Blancs (Maubeuge)** :
-- Environnement : Windows Server 2019, Active Directory, 349 postes, 12 serveurs
-- Missions : durcissement AD, GPO, MFA, automatisation de l'administration
+Projet d'AP réalisé en équipe pendant le BTS SIO option SISR (cas d'étude GSB, un laboratoire pharmaceutique de plus de 2 000 utilisateurs), **hors stage**. Le script crée les comptes à partir d'un fichier CSV, avec des règles de nommage et un rangement par unité d'organisation (UO).
+
+La version 1.1 ajoute notamment la gestion des accents et des homonymes, ainsi qu'un mode simulation (`-ModeTest`). Les valeurs du dépôt (domaine, mot de passe, chemins) sont des exemples à adapter : ne jamais réutiliser un mot de passe par défaut en production.
 
 ## Auteur
 
-**Mirwais Cassart** — Administrateur Systèmes & Réseaux  
-BTS SIO option SISR · En recherche d'alternance (Bachelor SecOps — IPSSI Lille, oct. 2026)  
-[LinkedIn](https://www.linkedin.com/in/mirwaiscassart/) · [Portfolio](https://mirwaiscassart.fr)
+**Mirwais Cassart** — technicien informatique junior, BTS SIO option SISR (systèmes et réseaux)
